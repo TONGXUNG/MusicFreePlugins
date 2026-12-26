@@ -1,0 +1,45 @@
+{
+  "desc": "TONGXUNG MusicFree 音乐插件订阅源。插件文件由 MusicFree 官方示例仓库托管；可用性受平台及网络情况影响。",
+  "plugins": [
+    {
+      "name": "Audiomack",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/audiomack/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/youtube/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/bilibili/index.js",
+      "version": "0.2.3"
+    },
+    {
+      "name": "Navidrome",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/navidrome/index.js",
+      "version": "0.0.0"
+    },
+    {
+      "name": "Suno",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/suno/index.js",
+      "version": "0.0.0"
+    },
+    {
+      "name": "Udio",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/udio/index.js",
+      "version": "0.0.0"
+    },
+    {
+      "name": "猫耳FM",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/maoerfm/index.js",
+      "version": "0.1.4"
+    },
+    {
+      "name": "快手",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/kuaishou/index.js",
+      "version": "0.0.2"
+    }
+  ]
+}
