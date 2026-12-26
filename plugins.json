@@ -1,5 +1,5 @@
 {
-  "desc": "TONGXUNG MusicFree 音乐插件订阅源。插件文件由 MusicFree 官方示例仓库托管；可用性受平台及网络情况影响。",
+  "desc": "此链接为 MusicFree 插件，插件开发及使用方式参考 https://musicfree.upup.fun",
   "plugins": [
     {
       "name": "Audiomack",
@@ -7,14 +7,14 @@
       "version": "0.0.2"
     },
     {
-      "name": "YouTube",
-      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/youtube/index.js",
-      "version": "0.0.1"
+      "name": "歌词网",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/geciwang/index.js",
+      "version": "0.0.0"
     },
     {
-      "name": "哔哩哔哩",
-      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/bilibili/index.js",
-      "version": "0.2.3"
+      "name": "歌词千寻",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/geciqianxun/index.js",
+      "version": "0.0.0"
     },
     {
       "name": "Navidrome",
@@ -22,12 +22,12 @@
       "version": "0.0.0"
     },
     {
-      "name": "Suno",
+      "name": "suno",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/suno/index.js",
       "version": "0.0.0"
     },
     {
-      "name": "Udio",
+      "name": "udio",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/udio/index.js",
       "version": "0.0.0"
     },
@@ -39,6 +39,26 @@
     {
       "name": "快手",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/kuaishou/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "音悦台",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/yinyuetai/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/youtube/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "bilibili",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/bilibili/index.js",
+      "version": "0.2.3"
+    },
+    {
+      "name": "WebDAV",
+      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/webdav/index.js",
       "version": "0.0.2"
     }
   ]
